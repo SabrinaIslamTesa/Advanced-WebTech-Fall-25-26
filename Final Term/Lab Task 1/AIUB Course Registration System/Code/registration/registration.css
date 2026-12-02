@@ -1,0 +1,116 @@
+/* Nav bar at the top of every page */
+.reg-nav {
+  display: flex;
+  gap: 16px;
+  padding: 12px 20px;
+  background: #1e3a5f;
+}
+
+.reg-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Box that holds the page content */
+.reg-main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+/* Basic text styles (Tailwind removes the defaults) */
+.reg-main h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.reg-main h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 18px 0 8px;
+}
+
+.reg-main ol {
+  list-style: decimal;
+  padding-left: 22px;
+}
+
+.reg-main p,
+.reg-main li {
+  margin-bottom: 6px;
+}
+
+/* Link that looks like a button */
+.reg-btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 18px;
+  background: #1e3a5f;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* Table for the course list */
+.reg-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reg-table th,
+.reg-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.reg-table th {
+  background: #e8eef5;
+}
+
+/* Red text for a full course */
+.reg-full {
+  color: red;
+  font-weight: bold;
+}
+
+/* Green text for eligible */
+.reg-ok {
+  color: green;
+  font-weight: bold;
+}
+
+/* Message area: green for success, red for error */
+.reg-msg-ok {
+  background: #d4f5d4;
+  color: #116611;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.reg-msg-error {
+  background: #fbd4d4;
+  color: #aa1111;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* Box for the registered courses panel */
+.reg-box {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+/* Small button for Take and Drop */
+.reg-small-btn {
+  padding: 4px 12px;
+  border: 1px solid #1e3a5f;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+}
